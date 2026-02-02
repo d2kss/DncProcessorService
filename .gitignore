@@ -1,0 +1,13 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+local.settings.json
+.vscode/
+*.swp
+*.swo
+*~
+c:\azurite/
+azurite/
+*.log

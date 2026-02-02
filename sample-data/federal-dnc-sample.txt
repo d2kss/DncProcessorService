@@ -1,0 +1,5 @@
+PhoneNumber|RegistrationDate|RegistrationType
+5555551234|2024-01-10|Residential
+5555555678|2024-01-12|Wireless
+5555559012|2024-01-18|Residential
+5555553456|2024-01-22|Wireless

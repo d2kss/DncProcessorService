@@ -1,0 +1,5 @@
+PhoneNumber|StateCode|RegistrationDate|RegistrationType
+5551234567|CA|2024-01-15|Residential
+5559876543|TX|2024-01-20|Wireless
+5551112222|NY|2024-01-25|Residential
+5553334444|FL|2024-01-30|Wireless
